@@ -1,4 +1,4 @@
 {
-  "payload": "{\"version\":\"1.4.5\",\"url\":\"https://github.com/katzenghgyt1/CatClient-Updates/releases/download/v1.4.5/CatClient-X-Setup-1.4.5.exe\",\"sha256\":\"7cea521207b3dd9d56a381b94a0d6b5058f47992f38d32e3e3f5006c8ed53164\",\"notes\":\"Setup-Fix: neue Versionen werden in eigenen Installationsordnern eingerichtet.\",\"mandatory\":false}",
-  "signature": "mdB0J9yubquma+UH489byXf8hIjLMqNrDJFq0FztP9y3a3QYlt0VJNMHwXidIOIweOMMhXA3s5ylRpvHTcnSCQ=="
+  "payload": "{\"version\":\"1.5.0\",\"url\":\"https://github.com/katzenghgyt1/CatClient-Updates/releases/download/v1.5.0/CatClient-X-Setup-1.5.0.exe\",\"sha256\":\"9bfd24862fce610de7345d0c7d9d0c7dfcfdef4711a28c2c4f86c1a6b34f90cb\",\"notes\":\"CatClip: Replay-Puffer, Auswahl fuer Bildschirm, Mikrofon und PC-Sound sowie lokale Clip-Bibliothek.\",\"mandatory\":true}",
+  "signature": "k/rV/Wrhn0crfbXtx7xLIKRlqrJOxYmHfTbjOb7rcQBLMeUmbiXn4dVsFPiTG5sRLfxEUQgA5OVTAOHZ/p+NAQ=="
 }

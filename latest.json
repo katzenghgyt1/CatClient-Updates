@@ -1,4 +1,4 @@
 {
-  "payload": "{\"version\":\"1.4.4\",\"url\":\"https://github.com/katzenghgyt1/CatClient-Updates/releases/download/v1.4.4/CatClient-X-Setup-1.4.4.exe\",\"sha256\":\"83ef335df0dbb9ab95415c2e283e241e9b127df190ca788552e4ef44f7721239\",\"notes\":\"Skin verbessert und Creator-Codes ueber GitHub\",\"mandatory\":false}",
-  "signature": "21c9fHmJYLupcd0eHeeTngVNOw+giO2DD2DRzD0ps4l1w0E84/5BL2obyIY4BeIapdxyoVDvVVCVuSdtdRTzAQ=="
+  "payload": "{\"version\":\"1.4.5\",\"url\":\"https://github.com/katzenghgyt1/CatClient-Updates/releases/download/v1.4.5/CatClient-X-Setup-1.4.5.exe\",\"sha256\":\"7cea521207b3dd9d56a381b94a0d6b5058f47992f38d32e3e3f5006c8ed53164\",\"notes\":\"Setup-Fix: neue Versionen werden in eigenen Installationsordnern eingerichtet.\",\"mandatory\":false}",
+  "signature": "mdB0J9yubquma+UH489byXf8hIjLMqNrDJFq0FztP9y3a3QYlt0VJNMHwXidIOIweOMMhXA3s5ylRpvHTcnSCQ=="
 }

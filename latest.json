@@ -1,4 +1,4 @@
 {
-  "payload": "{\"version\":\"1.5.1\",\"url\":\"https://github.com/katzenghgyt1/CatClient-Updates/releases/download/v1.5.1/CatClient-X-Setup-1.5.1.exe\",\"sha256\":\"36bc4b23b9e495056c85a0548506bdb65b85a49eeb8f0fc7a7d32d93c1ef29dc\",\"notes\":\"CatClip Studio: integrierter Player, Schnitt-Timeline, Autostart und neuer Audiomix.\",\"mandatory\":true}",
-  "signature": "XPkhs968N1XNny8I91F38xFPstwKabKerBv8pUzAFcxhdDsyjYNsUfGgN9xeTIeK4zz6DbPzPZsqsEpH4OftAQ=="
+  "payload": "{\"version\":\"1.5.2\",\"url\":\"https://github.com/katzenghgyt1/CatClient-Updates/releases/download/v1.5.2/CatClient-X-Setup-1.5.2.exe\",\"sha256\":\"5ff22131632663635b9711cbaae20b6cdc99ddd647b0ab8b955645b655a6d0e3\",\"notes\":\"Neuer Modrinth-Browser, bis zu 200 Treffer pro Seite und Mod-Updates beim Versionswechsel.\",\"mandatory\":true}",
+  "signature": "+CMkgtya+B76Pn9eiY/wGWXgT4V+X5kJplosXahCYgaV0mchPgKoZhAkh3aLNcX+OQ0E09j25qw7tgdztOy6Ag=="
 }

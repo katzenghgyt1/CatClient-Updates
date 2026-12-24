@@ -1,4 +1,4 @@
 {
-  "payload": "{\"version\":\"1.5.2\",\"url\":\"https://github.com/katzenghgyt1/CatClient-Updates/releases/download/v1.5.2/CatClient-X-Setup-1.5.2.exe\",\"sha256\":\"5ff22131632663635b9711cbaae20b6cdc99ddd647b0ab8b955645b655a6d0e3\",\"notes\":\"Neuer Modrinth-Browser, bis zu 200 Treffer pro Seite und Mod-Updates beim Versionswechsel.\",\"mandatory\":true}",
-  "signature": "+CMkgtya+B76Pn9eiY/wGWXgT4V+X5kJplosXahCYgaV0mchPgKoZhAkh3aLNcX+OQ0E09j25qw7tgdztOy6Ag=="
+  "payload": "{\"version\":\"1.5.3\",\"url\":\"https://github.com/katzenghgyt1/CatClient-Updates/releases/download/v1.5.3/CatClient-X-Setup-1.5.3.exe\",\"sha256\":\"fc597decd86151646b4c7fbbb07d4cca1cabfe7ad6b77b69246dfd69a7032ab4\",\"notes\":\"Silver Winter Edition: neue Startseite, Profilwechsel, Navigation und Silber-Design; vorhandene Funktionen bleiben erhalten.\",\"mandatory\":false}",
+  "signature": "aVhX/eRuPFkLvVHT/sP8SCO3OWvr6GD2fRri6/JW7YNGauZpmNvlUVHlc9/FSb018pOOq2Ri/d4MO+qzIolhBw=="
 }

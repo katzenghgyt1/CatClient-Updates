@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CatClient X – kostenloser Minecraft Java Launcher für Windows. Profile, Mods und CatClip an einem Ort.">
+<title>CatClient X — Silver Winter Edition</title>
+<link rel="icon" href="logo.png">
+<style>
+:root{color-scheme:dark;--bg:#090d15;--card:#111924;--ink:#f3f6fa;--muted:#a9b5c5;--line:#ffffff20;--ice:#9ce7f1}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 68% 7%,#24434e 0%,transparent 42%),radial-gradient(ellipse at 4% 55%,#172839 0%,transparent 45%),var(--bg);color:var(--ink);font:16px/1.6 system-ui,Segoe UI,sans-serif}
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--ice);outline-offset:5px}
+.wrap{max-width:1180px;margin:auto;padding:0 28px}
+.nav{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.04em;font-size:21px}
+.brand img{width:42px;height:42px;border-radius:12px}
+.navlinks{display:flex;align-items:center;gap:28px;color:var(--muted);font-size:14px}
+.navlinks a:hover{color:white}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid #ffffff24;border-radius:12px;padding:13px 22px;font-weight:750;transition:transform .2s,background .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px);background:#ffffff16}
+.primary{background:linear-gradient(135deg,#fff,#b9d1da);color:#101c25;border:0;box-shadow:0 10px 40px #9dc8cf33}
+.primary:hover{background:#e8faff}
+.small{padding:9px 16px}
+.hero{display:grid;grid-template-columns:1fr .95fr;align-items:center;gap:64px;min-height:570px;padding:84px 0}
+.eyebrow{display:inline-flex;gap:9px;align-items:center;color:#c0e8ed;background:#86bfc315;border:1px solid #a9e3eb35;border-radius:100px;padding:6px 12px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.dot{width:8px;height:8px;border-radius:50%;background:#79edda;box-shadow:0 0 15px #79edda}
+h1{font-size:clamp(54px,7vw,100px);margin:18px 0 20px;letter-spacing:-.082em;line-height:.96;background:linear-gradient(160deg,#fff,#acc4d0);-webkit-background-clip:text;color:transparent}
+h1 span{display:block;color:white}
+.lead{font-size:19px;color:var(--muted);max-width:530px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 14px}
+.meta{color:#8796a8;font-size:13px}
+.visual{position:relative;min-height:440px;border:1px solid #ffffff25;border-radius:32px;overflow:hidden;background:radial-gradient(circle at 50% 40%,#4c7887 0%,#1b3341 40%,#101722 80%);box-shadow:0 36px 100px #0007;display:grid;place-items:center}
+.visual::before{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,#e0f9ff13 50%,transparent 70%);transform:translateX(-25%);pointer-events:none}
+.snow{position:absolute;inset:0;background-image:radial-gradient(circle,#fff 1px,transparent 2px),radial-gradient(circle,#c1f3ff 1px,transparent 2px);background-size:61px 77px,103px 91px;background-position:12px 35px,48px 9px;opacity:.35;mask-image:linear-gradient(#000,transparent)}
+.mark{position:relative;width:min(270px,67%);filter:drop-shadow(0 16px 38px #031016aa);animation:float 7s ease-in-out infinite;border-radius:24px}
+.visual-label{position:absolute;bottom:22px;left:25px;right:25px;border-top:1px solid #ffffff24;padding-top:16px;display:flex;justify-content:space-between;align-items:center;color:#d0e4ea;font-size:12px;letter-spacing:.08em}
+.version{background:#ffffff14;border:1px solid #ffffff22;padding:5px 10px;border-radius:20px}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center;gap:16px}
+.strip strong{display:block;font-size:19px}
+.strip small{color:var(--muted)}
+section{scroll-margin-top:30px;padding:74px 0}
+h2{font-size:clamp(32px,5vw,49px);letter-spacing:-.06em;margin:8px 0 12px;line-height:1.1}
+.sub{color:var(--muted);max-width:680px;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{padding:26px;background:linear-gradient(140deg,#ffffff0c,#ffffff02);border:1px solid var(--line);border-radius:20px;min-height:190px}
+.icon{display:grid;place-items:center;background:#b9dfec15;width:44px;height:44px;color:#b9f1fb;font-size:23px;border:1px solid #ffffff1a;border-radius:12px;margin-bottom:16px}
+.card h3{margin:0 0 6px;font-size:20px;letter-spacing:-.03em}
+.card p{margin:0;color:var(--muted);font-size:14px}
+.showcase{padding:36px;border:1px solid var(--line);background:#111c29;border-radius:26px;display:grid;grid-template-columns:1fr 1.2fr;gap:32px;align-items:center}
+.preview{border:1px solid #c0e3ff35;border-radius:14px;padding:16px;background:linear-gradient(120deg,#0c131d,#233645);box-shadow:0 20px 50px #0005}
+.bar{display:flex;align-items:center;gap:8px;padding:1px 0 12px;border-bottom:1px solid var(--line);font-size:13px}
+.bar i{display:block;width:8px;height:8px;border-radius:50%;background:#accada}
+.mock{display:grid;grid-template-columns:98px 1fr;gap:14px;margin-top:16px}
+.mock nav{display:grid;gap:8px;align-content:start;color:#91a7bb;font-size:11px}
+.mock nav span{background:#ffffff0b;padding:8px;border-radius:7px}
+.mock-content{background:linear-gradient(125deg,#435c6b,#162832);border:1px solid #ffffff20;border-radius:10px;padding:18px;min-height:170px}
+.mock-content small{color:#b4dce6;font-size:10px}
+.mock-content strong{display:block;font-size:24px;letter-spacing:-.04em}
+.play{display:inline-block;margin-top:16px;padding:7px 18px;font-size:12px;font-weight:bold;background:#e6f4f9;color:#10212c;border-radius:6px}
+.label{margin-top:8px;color:#93a3b6;font-size:11px;text-align:right}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:700}
+details p{color:var(--muted)}
+.cta{text-align:center;padding:54px 25px;background:radial-gradient(ellipse at 50% 0,#294451,#111a26 70%);border:1px solid var(--line);border-radius:24px;margin:30px 0 65px}
+.cta .actions{justify-content:center}
+.footer{border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;color:var(--muted);padding:28px 0;flex-wrap:wrap;font-size:12px}
+.footer a{text-decoration:underline;text-underline-offset:3px}
+@keyframes float{50%{transform:translateY(-8px)}
+}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:35px;padding:48px 0}
+.visual{min-height:330px}
+.grid{grid-template-columns:1fr 1fr}
+.showcase{grid-template-columns:1fr}
+.navlinks{display:none}
+}
+@media(max-width:520px){.wrap{padding:0 18px}
+.grid{grid-template-columns:1fr}
+.strip{gap:7px}
+.strip strong{font-size:15px}
+.strip small{font-size:11px}
+.nav{height:70px}
+.brand{font-size:17px}
+.brand img{width:35px;height:35px}
+.nav .btn{font-size:12px}
+.hero{padding:40px 0}
+.visual{min-height:270px}
+.showcase{padding:20px}
+.mock{grid-template-columns:80px 1fr}
+.mock-content strong{font-size:18px}
+section{padding:50px 0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}
+}
+
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="nav">
+<a class="brand" href="#home">
+<img src="logo.png" alt="CatClient X Logo">CatClient X</a>
+<nav class="navlinks">
+<a href="#features">Features</a>
+<a href="#edition">Edition</a>
+<a href="#faq">FAQ</a>
+</nav>
+<a class="btn primary small" href="https://github.com/katzenghgyt1/CatClient-Updates/releases/latest">Download ↗</a>
+</header>
+<div class="hero" id="home">
+<div>
+<div class="eyebrow">
+<span class="dot">
+</span> Version 1.5.3 · Silver Winter</div>
+<h1>Dein Spiel.<br>Dein Client.</h1>
+<p class="lead">Minecraft Java, wie du es möchtest. Verwende deine Profile, Mods und Clips in einem modernen Launcher mit eigenem Look.</p>
+<div class="actions">
+<a class="btn primary" href="https://github.com/katzenghgyt1/CatClient-Updates/releases/latest">⬇ Kostenlos herunterladen</a>
+<a class="btn" href="#features">Entdecken →</a>
+</div>
+<div class="meta">Windows · Minecraft Java Edition · Kostenlos</div>
+</div>
+<div class="visual">
+<div class="snow">
+</div>
+<img class="mark" src="logo.png" alt="CatClient X Weihnachtslogo">
+<div class="visual-label">
+<span>CATCLIENT X / SILVER WINTER</span>
+<span class="version">1.5.3</span>
+</div>
+</div>
+</div>
+<div class="strip">
+<div>
+<strong>100 % kostenlos</strong>
+<small>Launcher</small>
+</div>
+<div>
+<strong>Dein Profil</strong>
+<small>Individuell konfigurieren</small>
+</div>
+<div>
+<strong>CatClip</strong>
+<small>Highlights speichern</small>
+</div>
+</div>
+<section id="features">
+<div class="eyebrow">ALLES AN EINEM ORT</div>
+<h2>Dein Setup. Deine Regeln.</h2>
+<p class="sub">Weniger Suchen, mehr Spielen. CatClient X bündelt die wichtigsten Werkzeuge für deinen Minecraft-Alltag.</p>
+<div class="grid">
+<article class="card">
+<div class="icon">▦</div>
+<h3>Profile</h3>
+<p>Verwalte verschiedene Minecraft-Versionen und deine eigenen Profile.</p>
+</article>
+<article class="card">
+<div class="icon">⬡</div>
+<h3>Mods &amp; Modrinth</h3>
+<p>Entdecke Mods und verwalte deine installierten Erweiterungen.</p>
+</article>
+<article class="card">
+<div class="icon">◉</div>
+<h3>CatClip</h3>
+<p>Speichere Highlights, überprüfe Clips und finde deine Lieblingsmomente wieder.</p>
+</article>
+<article class="card">
+<div class="icon">♙</div>
+<h3>Skin-Vorschau</h3>
+<p>Sieh dir deinen Minecraft-Charakter direkt im Launcher an.</p>
+</article>
+<article class="card">
+<div class="icon">✧</div>
+<h3>Silver Winter</h3>
+<p>Ein ruhiges Winterdesign mit silbernen Akzenten und klarer Navigation.</p>
+</article>
+<article class="card">
+<div class="icon">↻</div>
+<h3>Updates</h3>
+<p>Neue Launcher-Versionen findest du auf der offiziellen Release-Seite.</p>
+</article>
+</div>
+</section>
+<section id="edition">
+<div class="showcase">
+<div>
+<div class="eyebrow">NEUE EDITION</div>
+<h2>Winter.<br>Neu gedacht.</h2>
+<p class="sub">Silver Winter 1.5.3 bringt eine neue Startseite mit direkter Profilauswahl. Deine vertrauten Menüs bleiben erhalten.</p>
+<a class="btn" href="https://github.com/katzenghgyt1/CatClient-Updates/releases/tag/v1.5.3">Versionshinweise ↗</a>
+</div>
+<div>
+<div class="preview">
+<div class="bar">
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+<span>CatClient X — Silver Winter</span>
+</div>
+<div class="mock">
+<nav>
+<span>⌂ Startseite</span>
+<span>▦ Profile</span>
+<span>⬡ Mods</span>
+<span>◉ CatClip</span>
+</nav>
+<div class="mock-content">
+<small>DEIN PROFIL</small>
+<strong>Minecraft Java</strong>
+<small>Dein nächstes Abenteuer wartet.</small>
+<br>
+<span class="play">▶ Spielen</span>
+</div>
+</div>
+</div>
+<div class="label">Illustration des Launcher-Designs</div>
+</div>
+</div>
+</section>
+<section id="faq">
+<h2>Häufige Fragen</h2>
+<details>
+<summary>Ist CatClient X kostenlos?</summary>
+<p>Ja. Der Launcher steht kostenlos über GitHub zum Download bereit.</p>
+</details>
+<details>
+<summary>Brauche ich Minecraft?</summary>
+<p>Für Minecraft Java benötigst du ein eigenes berechtigtes Minecraft-Konto.</p>
+</details>
+<details>
+<summary>Wie installiere ich den Launcher?</summary>
+<p>Öffne die Release-Seite, lade die aktuelle Windows-Setup-Datei herunter und führe sie aus.</p>
+</details>
+<details>
+<summary>Wo finde ich Updates?</summary>
+<p>Alle veröffentlichten Versionen findest du unter <a href="https://github.com/katzenghgyt1/CatClient-Updates/releases">GitHub Releases</a>.</p>
+</details>
+</section>
+<div class="cta">
+<div class="eyebrow">BEREIT?</div>
+<h2>Starte dein Abenteuer.</h2>
+<p class="sub" style="margin:0 auto">Hol dir CatClient X für Windows.</p>
+<div class="actions">
+<a class="btn primary" href="https://github.com/katzenghgyt1/CatClient-Updates/releases/latest">⬇ Zum Download</a>
+<a class="btn" href="https://github.com/katzenghgyt1/CatClient-Updates/issues">Feedback ↗</a>
+</div>
+</div>
+<footer class="footer">
+<span>© 2026 CatClient X · Unabhängiges Minecraft-Projekt. Nicht mit Mojang oder Microsoft verbunden.</span>
+<a href="https://github.com/katzenghgyt1/CatClient-Updates">GitHub</a>
+</footer>
+</main>
+</body>
+</html>

@@ -1,4 +1,4 @@
 {
-  "payload": "{\"version\":\"1.6.0\",\"url\":\"https://github.com/katzenghgyt1/CatClient-Updates/releases/download/v1.6.0/CatClient-X-Setup-1.6.0.exe\",\"sha256\":\"bff6684ee48ca2690e27afca4597a053b63932961ac9fbeb3448c90b9a9107e6\",\"notes\":\"Silver Alpine Edition: neue Launcher-Oberfläche, anpassbarer Layout-Editor, geschütztes RightShift-Modul, Discord-Website-Link und CatClip-Autostart.\",\"mandatory\":false}",
-  "signature": "o6lcBnGqH2lCy6wakXo6TuvJL5n8qA7ply+mW6TWVJjBXi5S4pvPFUtCh1+NKobGcoRgpmT5KcwQ/Rk3ztz8Bg=="
+  "payload": "{\"version\":\"1.7.3\",\"url\":\"https://github.com/katzenghgyt1/CatClient-Updates/releases/download/v1.7.3/CatClient-X-Setup-1.7.3.exe\",\"sha256\":\"6497708a3ef7b62b755a72533b6fb8588e8bea1d8c506a226be42e8f7b1d2834\",\"notes\":\"Spectrum: farbige Menus, neue Bilder, Discord-Website, RightShift 1.1.6 und freiwillige Crash-Tickets. Windows-Livetest noch offen.\",\"mandatory\":false}",
+  "signature": "TIOS6dVysK7+3M08lipE4nedKqhS1UjUKXqLorYV4znbfBFVXZ0ab5Fk582Iqk1WZqePu6+d+C2wz4YMPld0Aw=="
 }

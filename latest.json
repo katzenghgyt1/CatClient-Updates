@@ -1,4 +1,4 @@
 {
-  "payload": "{\"version\":\"1.8.1\",\"url\":\"https://github.com/katzenghgyt1/CatClient-Updates/releases/download/v1.8.1/CatClient-X-Setup-1.8.1.exe\",\"sha256\":\"04f2f31ee23b7f251698982454885cc4cf114f774ff4f857647a6e1aa150f028\",\"notes\":\"Glass: RightShift Carousel, Mausrad, hochauflösende Icons, eigenes CatClient-Abzeichen, CatPoints und kontrollierte GLB-Cosmetic-Vorschau. Gegenseitige Anzeige noch nicht freigegeben.\",\"mandatory\":false}",
-  "signature": "qqbEbpWa/v7r8aqw0bN5/MyodNjMNbnV1eeXW26L/5HNBtX8evzTv9Idx3GJB71EId/R+NJFEB29fpIIsawpDw=="
+  "payload": "{\"version\":\"1.8.2\",\"url\":\"https://github.com/katzenghgyt1/CatClient-Updates/releases/download/v1.8.2/CatClient-X-Setup-1.8.2.exe\",\"sha256\":\"b0273abb116add431ee65c2f9f8ca82327c83a62dbb262613adfd4a6e318fe55\",\"notes\":\"Performance: RightShift 1.2.0, adaptive Blur, Armor-HUD, komplette Tastatur, CatClip 60/120 FPS, Network-Bannpruefung und JSON-Emotes. Remote-Anzeige bleibt bis Multiplayer-Test deaktiviert.\",\"mandatory\":false}",
+  "signature": "l/UOVe622f5DsvOEUkgoa2wLXSKULFgwLyK990FufMtrUK8VKgdzUmNYE979a/7Qq6URp0ZOXN6t7eFxmPLzAQ=="
 }

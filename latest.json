@@ -1,4 +1,4 @@
 {
-  "payload": "{\"version\":\"1.8.2\",\"url\":\"https://github.com/katzenghgyt1/CatClient-Updates/releases/download/v1.8.2/CatClient-X-Setup-1.8.2.exe\",\"sha256\":\"b0273abb116add431ee65c2f9f8ca82327c83a62dbb262613adfd4a6e318fe55\",\"notes\":\"Performance: RightShift 1.2.0, adaptive Blur, Armor-HUD, komplette Tastatur, CatClip 60/120 FPS, Network-Bannpruefung und JSON-Emotes. Remote-Anzeige bleibt bis Multiplayer-Test deaktiviert.\",\"mandatory\":false}",
-  "signature": "l/UOVe622f5DsvOEUkgoa2wLXSKULFgwLyK990FufMtrUK8VKgdzUmNYE979a/7Qq6URp0ZOXN6t7eFxmPLzAQ=="
+  "payload": "{\"version\":\"1.8.3\",\"url\":\"https://github.com/katzenghgyt1/CatClient-Updates/releases/download/v1.8.3/CatClient.exe\",\"sha256\":\"cd97c55aa6a565801dd3adc3715932b7a446ae8d054e16115a67e51fc44b6116\",\"notes\":\"Crimson Red: neuer animierter Overview, ausklappbare Kategorien, zuletzt besuchte Server mit Direktbeitritt, eigener 3D-Skin und aktive Cosmetics. Bestehende Designs bleiben erhalten.\",\"mandatory\":false}",
+  "signature": "ExZxUhx3ROSaYTKEomsU3be9jJjircupQZpSwPfa3u9NIPpOeFnUYSjK16J+c97GsX8k2ONYtwUwH4lzW0jkDg=="
 }

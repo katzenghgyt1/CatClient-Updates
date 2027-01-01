@@ -1,4 +1,4 @@
 {
-  "payload": "{\"version\":\"1.8.3\",\"url\":\"https://github.com/katzenghgyt1/CatClient-Updates/releases/download/v1.8.3/CatClient.exe\",\"sha256\":\"cd97c55aa6a565801dd3adc3715932b7a446ae8d054e16115a67e51fc44b6116\",\"notes\":\"Crimson Red: neuer animierter Overview, ausklappbare Kategorien, zuletzt besuchte Server mit Direktbeitritt, eigener 3D-Skin und aktive Cosmetics. Bestehende Designs bleiben erhalten.\",\"mandatory\":false}",
-  "signature": "ExZxUhx3ROSaYTKEomsU3be9jJjircupQZpSwPfa3u9NIPpOeFnUYSjK16J+c97GsX8k2ONYtwUwH4lzW0jkDg=="
+  "payload": "{\"version\":\"1.9.0\",\"url\":\"https://github.com/katzenghgyt1/CatClient-Updates/releases/download/v1.9.0/CatClient.exe\",\"sha256\":\"bb37a979d1e248b31cbeb334443cb929d57508aa5e85514a17bc5422770a2c34\",\"notes\":\"Premium Update: Shop mit Modellvorschau, 5 Minispiele, RightShift 1.3.0 mit 22 neuen HUD-Modulen, Schild-Anlaufanzeige und optionalem AutoChat. Multiplayer-Features bleiben bis zum Spieltest deaktiviert.\",\"mandatory\":false}",
+  "signature": "82kDMzQxUG2EyPEstWAq/XEjifkvU2uH8n9kU4jjkxO/PfPtWIT2C4paFseh5OK8ZHQtZKnMTnX4zJeB2FjWBQ=="
 }
